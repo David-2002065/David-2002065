@@ -62,12 +62,12 @@ I'm comfortable owning a product end to end: database, API, architecture, state,
 
 ### 💼 Experience
 
-| Role                                    | Company                                | Period              |
-| --------------------------------------- | -------------------------------------- | ------------------- |
-| Frontend Developer                      | Longhorn Logistics Group (Quantum ELD) | Oct 2024 – Jul 2026 |
-| Fullstack Developer                     | Zamonaviy Kommunikatsiyalar            | Nov 2021 – Sep 2024 |
-| Fullstack Developer (Remote, part-time) | Promuz                                 | Mar 2024 – May 2024 |
-| Fullstack Developer                     | DataSite Technology                    | Jan 2021 – May 2021 |
+| Role                                    | Company                                                           | Period              |
+| --------------------------------------- | ----------------------------------------------------------------- | ------------------- |
+| Frontend Developer                      | [Longhorn Logistics Group (Quantum ELD)](https://quantumeld.com/) | Oct 2024 – Jul 2026 |
+| Fullstack Developer                     | [Zamonaviy Kommunikatsiyalar](https://zk.uz/)                     | Nov 2021 – Sep 2024 |
+| Fullstack Developer (Remote, part-time) | [Promuz](https://www.prom.uz/)                                    | Mar 2024 – May 2024 |
+| Fullstack Developer                     | [DataSite Technology](https://datasite.uz/)                       | Jan 2021 – May 2021 |
 
 ---
 
