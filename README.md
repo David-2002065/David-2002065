@@ -85,7 +85,8 @@ I'm open to:
 
 - 🌐 Portfolio: [david-2002065.github.io](https://david-2002065.github.io/)
 - 💼 LinkedIn: [Dilshod Bunyodov](https://www.linkedin.com/in/dilshod-bunyodov-1a3b13220/)
-- ✉️ Email: [dilshodbunyodov2020@gmail.com](mailto:dilshodbunyodov2020@gmail.com)
+- ✉️ Email: [dilshodbunyodov2020@gmail.com](mailto:dilshodbunyodov2020@gmail.com) · [dilshodmackbook@gmail.com](mailto:dilshodmackbook@gmail.com)
+- 📸 Instagram: [craftica.ai](https://www.instagram.com/craftica.ai/)
 - 💬 Telegram: [@Bunyodovf](https://t.me/Bunyodovf)
 
 If you're building something serious, let's talk.
