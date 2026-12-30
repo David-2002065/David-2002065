@@ -64,8 +64,8 @@ I'm comfortable owning a product end to end: database, API, architecture, state,
 
 | Role                                    | Company                                                           | Period              |
 | --------------------------------------- | ----------------------------------------------------------------- | ------------------- |
-| Senior Software Engineer                      | [Expensify)](https://www.expensify.com/) | May 2026 – Jul 2026 |
-| Senior Software Engineer                      | [UpWork)](https://www.expensify.com/) | May 2026 – Jul 2026 |
+| Senior Software Engineer                      | [Expensify](https://www.expensify.com/) | May 2026 – Jul 2026 |
+| Senior Software Engineer                      | [UpWork](https://www.expensify.com/) | May 2026 – Jul 2026 |
 | Frontend Developer                      | [Longhorn Logistics Group (Quantum ELD)](https://quantumeld.com/) | Oct 2024 – Jul 2026 |
 | Fullstack Developer                     | [Zamonaviy Kommunikatsiyalar](https://zk.uz/)                     | Nov 2021 – Sep 2024 |
 | Fullstack Developer (Remote, part-time) | [Promuz](https://www.prom.uz/)                                    | Mar 2024 – May 2024 |
